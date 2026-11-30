@@ -1,0 +1,13 @@
+community,size,top_classes,example_drugs
+0,399,Azoles; Alkylating Activity; Full Opioid Agonists,"Quinidine, Verapamil, Progesterone, Cimetidine, Tamoxifen"
+1,366,Phenothiazines; Cholinergic Muscarinic Antagonists; Adrenergic beta2-Agonists,"Amitriptyline, Clozapine, Desipramine, Imipramine, Olanzapine"
+2,320,Nonsteroidal Anti-inflammatory Compounds; Cephalosporins; Penicillins,"Diclofenac, Probenecid, Nateglinide, Glyburide, Conjugated Estrogens"
+3,77,Increased Diuresis; Sulfonamides; Local Anesthesia,"Methazolamide, Sulfanilamide, Celecoxib, Ropivacaine, Topiramate"
+4,75,Corticosteroid Hormone Receptor Agonists; Progesterone Congeners; Cholecalciferol,"Prednisolone, Betamethasone, Ciclesonide, Methyltestosterone, Methylprednisolone"
+5,73,Benzodiazepines; General Anesthesia; Decreased Central Nervous System Disorganized Electrical Activity,"Diazepam, Propofol, Zolpidem, Methoxyflurane, Halothane"
+6,73,Nucleic Acid Synthesis Inhibitors; Aminoglycosides; Nucleoside Analog,"Rivastigmine, Choline, Cytarabine, Theobromine, Cladribine"
+7,18,Full Opioid Agonists; Opioid Antagonists; Opioid Agonists,"Tapentadol, Oxymorphone, Hydrocodone, Naltrexone, Diphenoxylate"
+8,7,Retinoids; Vitamin A,"Alitretinoin, Acitretin, Isotretinoin, Adapalene, Tamibarotene"
+9,3,X-Ray Contrast Activity,"Diatrizoate, Metrizamide, Iodipamide"
+10,3,"Heparin, Low-Molecular-Weight; Factor Xa Inhibitors","Fondaparinux sodium, Enoxaparin, Ardeparin"
+11,3,Polyenes,"Nystatin, Natamycin, Amphotericin B"
